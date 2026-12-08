@@ -1,0 +1,105 @@
+/**
+ * Lumo Content Restriction - Meta Box Styles
+ *
+ * Styles for post/page restriction meta box
+ *
+ * @package LumoContentRestrictor
+ * @since 1.0.0
+ */
+
+.lumocr-metabox-wrap {
+    margin: -6px -12px -12px;
+    padding: 12px;
+}
+
+.lumocr-metabox-field {
+    margin-bottom: 16px;
+}
+
+.lumocr-metabox-field:last-child {
+    margin-bottom: 0;
+}
+
+.lumocr-metabox-field label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.lumocr-metabox-select,
+.lumocr-metabox-input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.15s ease-in-out;
+}
+
+.lumocr-metabox-select:focus,
+.lumocr-metabox-input:focus {
+    outline: none;
+    border-color: #0d737a;
+    box-shadow: 0 0 0 3px rgba(13, 115, 122, 0.16);
+}
+
+.lumocr-user-select {
+    min-height: 100px;
+}
+
+.lumocr-checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    background: #f8fafc;
+    border-radius: 4px;
+}
+
+.lumocr-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.lumocr-checkbox-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.lumocr-metabox-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px;
+    background: #f2fbfb;
+    border-left: 3px solid #0d737a;
+    border-radius: 4px;
+    margin-top: 16px;
+}
+
+.lumocr-metabox-info .dashicons {
+    color: #015359;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.lumocr-metabox-info p {
+    margin: 0;
+    font-size: 13px;
+    color: #334155;
+    line-height: 1.5;
+}
+
+.description {
+    display: block;
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 12px;
+    font-style: italic;
+}
+

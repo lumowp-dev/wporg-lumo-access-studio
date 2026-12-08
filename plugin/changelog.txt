@@ -1,0 +1,41 @@
+= Changelog =
+
+All notable changes to Lumo Content Restriction are documented in this file.
+
+= 2.10.11 - 2026-11-08 =
+
+* Updated the display name to Lumo Content Restriction – User Role & Page Access Control. Existing links, settings and access rules remain unchanged.
+
+= 2.10.10 - 2026-11-05 =
+
+* Updated the product name to Lumo Access Studio, with a matching folder and translation domain. Existing settings and access rules are preserved.
+
+= 2.10.8 - 2026-11-02 =
+
+* Fixed settings saving and selection of multiple roles.
+* Fixed the return URL after login and the global redirect destination.
+* Protected standard REST responses and restricted content in secondary displays.
+* Limited settings-access delegation to administrators and hardened input validation.
+* Preserved WordPress admin notices and removed the unused debug switch.
+
+= 2.10.6 - 2026-10-04 =
+
+* Released as a free plugin. License checks and remote notices are not included.
+
+= 2.10.5 - 2026-10-04 =
+
+* Fixed post type rules so they apply even when global restrictions are off.
+* Hide Restricted Posts from Archives now removes those posts from archive, blog, search, and feed listings.
+
+= 2.10.4 - 2026-10-04 =
+
+* Admin colors now follow the teal of the Lumo Access Studio character.
+
+= 2.10.3 - 2026-10-04 =
+
+* The settings header and welcome screen now feature the Lumo Access Studio character.
+
+= 2.10.2 - 2026-10-04 =
+
+* Added license activation and product updates under Lumo WP.
+* Added the shared Lumo WP menu and news screen.
